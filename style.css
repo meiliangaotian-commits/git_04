@@ -1,0 +1,40 @@
+
+@charset "UTF-8";
+
+body {
+    margin: 0;
+    font-family: sans-serif;
+    background-color: #f0f8ff;
+    color: #333;
+}
+
+header {
+    background-color: #6495ed;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+main {
+    width: 80%;
+    max-width: 800px;
+    margin: 30px auto;
+}
+
+section {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+
+h2 {
+    color: #4169e1;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #6495ed;
+    color: white;
+}
